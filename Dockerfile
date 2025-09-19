@@ -5,7 +5,7 @@ FROM python:3.9
 WORKDIR /app
 
 # Copy the application files into the container
-COPY . .
+COPY . . 
 
 # Install necessary packages
 RUN apt-get update && apt-get install -y unixodbc unixodbc-dev
