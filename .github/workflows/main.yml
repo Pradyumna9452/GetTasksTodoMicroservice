@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      IMAGE_NAME: todo-GetTasksTodo
+      IMAGE_NAME: gettaskstodo
       IMAGE_TAG: v1
       ACR_NAME: acrdevtodoapp01
       ACR_LOGIN_SERVER: acrdevtodoapp01.azurecr.io
